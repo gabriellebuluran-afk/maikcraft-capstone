@@ -1,4 +1,4 @@
-# Maikens
+# MAIKCRAFT
 
 A made-to-order boutique platform — a customer storefront, AI-assisted atelier tools,
 and two internal consoles (admin/owner and staff counter), built on the MERN stack.
