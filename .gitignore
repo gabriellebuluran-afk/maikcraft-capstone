@@ -1,0 +1,17 @@
+# Secrets — never commit these
+.env
+frontend/.env
+
+# Dependencies
+node_modules/
+
+# Uploads live on Cloudinary in production; local copies stay local
+backend/uploads/
+
+# Build output
+dist/
+.vercel
+
+# Screenshots left behind by a failed end-to-end test
+e2e/screenshots/*
+!e2e/screenshots/.gitkeep
